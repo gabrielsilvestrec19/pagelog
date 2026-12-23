@@ -34,7 +34,7 @@ const bookRepository = {
     });
   },
 
-  async findAById(id: string) {
+  async findById(id: string) {
     return prisma.book.findUnique({
       where: { id },
       include: {

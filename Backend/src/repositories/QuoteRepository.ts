@@ -44,3 +44,6 @@ const quoteRepository = {
     });
   },
 };
+
+export { quoteRepository};
+export type { CreateQuoteDTO, UpdateQuoteDTO }

@@ -9,7 +9,7 @@ interface CreateUserDTO {
 interface UpdateUserDTO {
   name?: string;
   email?: string;
-  passwors?: string;
+  password?: string;
 }
 
 const userRepository = {
